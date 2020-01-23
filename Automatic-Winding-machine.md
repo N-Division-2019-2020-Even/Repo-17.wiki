@@ -1,7 +1,7 @@
 ## Introduction:
 A  winding  machine  winds  a material  such as metal  wire,  thread,  or  paper,  onto  a  core, spool,  or  bobbin. There  are  several  different types  of  winding  machines,  from  simple manual feed machines to complex computer-numeric-control (CNC) machines. Some of the more common uses for winding machines are coil  winding,  rope  winding,  and  continuous filament winding.
 
-## What is a thread winding machine?
+## What is a Thread Winding Machine?
 Winding machines are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle.
 The advances in Automation, has brought innumerous development in various fields especially in textile industries. But the small scale textile industries are unable to make use of the automatic machines for winding the thread due to complexity and the high cost.
 

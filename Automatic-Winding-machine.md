@@ -1,4 +1,3 @@
-# Automatic Winding Machine
 ## Introduction:
 A  winding  machine  winds  a material  such as metal  wire,  thread,  or  paper,  onto  a  core, spool,  or  bobbin. There  are  several  different types  of  winding  machines,  from  simple manual feed machines to complex computer-numeric-control (CNC) machines. Some of the more common uses for winding machines are coil  winding,  rope  winding,  and  continuous filament winding.
 

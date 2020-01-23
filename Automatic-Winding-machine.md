@@ -52,3 +52,10 @@ speed.
 
 ### LED display
 ![](https://www.deltakit.net/wp-content/uploads/2018/05/4-digits-7-segment-tm1637-digital-tube-led-with-clock-display-module.jpg)
+
+## References:
+1.[Automatic Thread Winding Machine pdf](https://www.semanticscholar.org/paper/Automatic-Thread-Winding-Machine-using-Embedded-Ahmed/b7cd897b6fdfdff12f3347b3c5d5f2985f02763e)
+2.[Winding Machine Wikpedia](https://en.wikipedia.org/wiki/Winding_machine)
+3.[Arduino Stepper Motor Drive Coil Winder](https://www.youtube.com/watch?v=Y9zn1liTdnc)
+4.[DIY Arduino based Winding Machine](https://youtu.be/FovKKOP4ps4)
+5.[DIY Thread winding machine arduino based](https://www.youtube.com/watch?v=tsxu_KMYnTs&feature=emb_logo)

@@ -3,6 +3,7 @@ AUTOMATIC WINDING MACHINE
 Problem definition: Wire Winded coils are used in motors ,solenoids, inductors and many other equipments. Today, coil windings are no more preferred by labours. Industrial winding  are much efficient and fast in doing this job. An industry which manufactures such machines is interested in making ready a small scale demo machine. To complete a coil manually will be of great inconvenience and waste of time .Furthermore,to have a good quality of automatic coil winding machine requires expensive tools and it is not so user friendly. 
 
 |Sr No.|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINTS|
+|----|----|----|------|-----|-----|
 |1.|When you want it delivered?|Three months|||**|
 |2.|How you wish to control it?|Semi-Automatic||**||
 |3.|What is the Budget of your Project?|As cheap as possible.|**|||	

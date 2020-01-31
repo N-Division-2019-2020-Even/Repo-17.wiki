@@ -41,7 +41,8 @@
 The winding machine should be affordable and user friendly and must have glossy metallic look. It should have a low maintenance cost and optimised machine with fast cycle time and high accuracy .It should mainly be portable and must have semi-automatic working mechanism.
 
 ****Functions****
-1. Sense the wool.
+
+1.Sense the wool.
 
 2.Hold the wool.
 

@@ -26,7 +26,7 @@
 
 4.It should have a glossy ,metallic look .
 
-5.It should be portable and semi-automatic.
+5.It should be portable.
 
 6.It should produce a high frequency sound ,once the winding is over.
 
@@ -41,20 +41,21 @@
 The winding machine should be affordable and user friendly and must have glossy metallic look. It should have a low maintenance cost and optimised machine with fast cycle time and high accuracy .It should mainly be portable and must have semi-automatic working mechanism.
 
 ****Functions****
+1. Sense the wool.
 
-1.It should display the number of turns wound on the spool.
+2.Hold the wool.
 
-2.It should be semi-automatic and portable.
+3.It should display the number of turns wound on the spool.
 
-3.It should display the time period for one complete spooling.
+4.It should be semi-automatic.
 
-4.There should be minimum wastage of the material(wool).
+5.Maintaining uniform speed and rotation.
 
-5.It should be safe and easy to use.
+6.Horizontal motion of the string so that it is wound uniformly.
 
 ****PROBLEM DEFINITION****
 
-The winding machine contains a LED display which displays number of turns wound on spool and even the time period for one complete spooling .It should be safe and easy to use and there should be minimum wastage of wool.
+The winding machine should be able to sense and hold the wool. It should be semi-automatic and should contain a LED display which displays number of turns wound on spool. The machine should maintain uniform speed and rotation. The string move horizontally so that it is wound uniformly.
 
 ****Constraints****
 
@@ -62,15 +63,11 @@ The winding machine contains a LED display which displays number of turns wound 
 
 2.The budget should be under certain limits.
 
-3.Competition with the other developers in market.
+3.Shape of packaging is cake or cone.
 
-4.Shape of packaging is cake or cone.
+4.Weight of the machine should be minimum.
 
-5.There may be complaints regarding usage of duplicate machines.
-
-6.Weight of the machine should be as low as possible.
-
-7.It should work continuously for three hours.
+5.It should work continuously for three hours.
 
 **PROBLEM DEFINITION**
 

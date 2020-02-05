@@ -20,15 +20,15 @@
        
 1.It should be as cheap as possible.
 
-2.It should be user-friendly.   
+2.It should be semi-automatic.
+
+3.It should be user-friendly.   
    
-3.It should wind more wool in less period of time.
+4.It should wind more wool in less period of time.
 
-4.It should have a glossy ,metallic look .
+5.It should have a glossy ,metallic look .
 
-5.It should be portable.
-
-6.It should produce a high frequency sound ,once the winding is over.
+6.It should be portable.
 
 7.Optimised machine.
 
@@ -48,11 +48,13 @@ The winding machine should be affordable and user friendly and must have glossy 
 
 3.It should display the number of turns wound on the spool.
 
-4.It should be semi-automatic.
+4.Maintaining uniform speed and rotation.
 
-5.Maintaining uniform speed and rotation.
+5.Horizontal motion of the string so that it is wound uniformly.
 
-6.Horizontal motion of the string so that it is wound uniformly.
+6.LED Display
+
+7.It should produce a high frequency sound ,once the winding is over.
 
 ****PROBLEM DEFINITION****
 
@@ -64,7 +66,7 @@ The winding machine should be able to sense and hold the wool. It should be semi
 
 2.The budget should be under certain limits.
 
-3.Shape of packaging is cake or cone.
+3.Shape of packaging is cake
 
 4.Weight of the machine should be minimum.
 

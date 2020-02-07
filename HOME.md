@@ -5,7 +5,7 @@
 
 |Roll No.|Name|
 |----|--------------------|
-|1410|DHANASHREE RANE|
+|1410|DHANASHRI RANE|
 |1428|SHARATH S SHANBHAG|
 |1442|VISHWAS R B|
 |1458|MUKTA S WARAD|
